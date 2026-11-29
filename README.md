@@ -1,5 +1,7 @@
 # Web Embed
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/notenerd)
+
 Embed any website as a live, interactive browser view inside an Obsidian note.
 
 ## Usage
@@ -29,3 +31,7 @@ Open Settings → Web Embed to configure:
 ## License
 
 MIT — see LICENSE.
+
+## Support
+
+Web Embed is free and built by one person. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/notenerd). It helps keep the plugin maintained.

@@ -43,6 +43,16 @@ var WebEmbedSettingTab = class extends import_obsidian.PluginSettingTab {
             }
           })
       );
+
+    containerEl.createEl("h3", { text: "Support" });
+    new import_obsidian.Setting(containerEl)
+      .setName("Buy me a coffee")
+      .setDesc("Web Embed is free and built by one person. If it saves you time, a coffee helps keep it going.")
+      .addButton((btn) =>
+        btn.setButtonText("Buy me a coffee").onClick(() => {
+          window.open("https://buymeacoffee.com/notenerd", "_blank");
+        })
+      );
   }
 };
 
